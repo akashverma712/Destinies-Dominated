@@ -375,9 +375,7 @@ export default function App() {
               {/* PAGE 1: TITLE PAGE */}
               <section className="titlepage">
 
-                <p className="titlepage__edition">
-                  A NOVEL
-                </p>
+         
 
                 <h1>Destinies Dominated</h1>
 
