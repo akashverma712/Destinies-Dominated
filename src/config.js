@@ -11,5 +11,5 @@ export const site = {
   upiId: "",
 
   supportText:
-    "Support my journey as an author"
+    "Buy me a coffee"
 };
